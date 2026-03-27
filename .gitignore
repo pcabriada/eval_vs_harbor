@@ -1,0 +1,14 @@
+# Local caches and run outputs (large; may trip secret scanning)
+.dataset_cache/
+h1_results/
+h2_results/
+logs/
+
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Archives
+*.zip
